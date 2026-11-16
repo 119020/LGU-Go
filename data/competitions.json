@@ -2323,6 +2323,26 @@
         "location": "广东广州海珠",
         "total_round": 6,
         "source": "https://m.yunbisai.com/AgainstPlan/eventResult?id=221869&eventid=60520&groupid=298722&type=group"
+      },
+      {
+        "competition_id": 191,
+        "year": 2026,
+        "competition": "第2届 广东大学生联赛（甲组）",
+        "start_date": "2026-11-13T16:00:00.000Z",
+        "end_date": "2026-11-14T16:00:00.000Z",
+        "location": "广东广州海珠",
+        "total_round": 7,
+        "source": "https://m.yunbisai.com/AgainstPlan/eventResult?id=262587&eventid=72768&groupid=354294&type=group"
+      },
+      {
+        "competition_id": 192,
+        "year": 2026,
+        "competition": "第2届 广东大学生联赛（乙组）",
+        "start_date": "2026-11-13T16:00:00.000Z",
+        "end_date": "2026-11-14T16:00:00.000Z",
+        "location": "广东广州海珠",
+        "total_round": 7,
+        "source": "https://m.yunbisai.com/AgainstPlan/eventResult?id=262586&eventid=72768&groupid=354293&type=group"
       }
     ],
     "56": [
@@ -37556,6 +37576,1060 @@
         "black_team": "",
         "white_player": "马睿雪",
         "white_team": "",
+        "result": "黑中盘胜"
+      }
+    ],
+    "191": [
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 1,
+        "table": "'1-1",
+        "black_player": "田和鑫",
+        "black_team": "南方医科大学一队",
+        "white_player": "曾子荣",
+        "white_team": "香港中文大学（深圳）一队",
+        "result": "https://h5.foxwq.com/yehunewshare/?chessid=1794623526070001083&title=&desc=%E6%97%A0%E5%90%8D%E6%9E%AA%E7%A5%9E%20VS%20%E7%94%B0%E5%92%8C%E9%91%AB&catelog=8&statisticsShareType=8&clientType=64&boardsize=19&uid=500275995&report=0"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 1,
+        "table": "'1-2",
+        "black_player": "王以诺",
+        "black_team": "香港中文大学（深圳）一队",
+        "white_player": "孙翔宇",
+        "white_team": "南方医科大学一队",
+        "result": "https://home.yikeweiqi.com/mobile.html?_cb=1794806163904#/sgf/detail?id=14468414&type=0"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 1,
+        "table": "'1-3",
+        "black_player": "金梦佳",
+        "black_team": "南方医科大学一队",
+        "white_player": "付涵一",
+        "white_team": "香港中文大学（深圳）一队",
+        "result": "https://home.yikeweiqi.com/mobile.html#/sgf/detail?id=14467361&type=0"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 2,
+        "table": "'3-1",
+        "black_player": "林展任",
+        "black_team": "华南农业大学一队",
+        "white_player": "曾子荣",
+        "white_team": "香港中文大学（深圳）一队",
+        "result": "https://h5.foxwq.com/yehunewshare/?chessid=1794630277070001178&title=&desc=%E6%97%A0%E5%90%8D%E6%9E%AA%E7%A5%9E%20VS%20%E6%9E%97%E5%B1%95%E4%BB%BB&catelog=8&statisticsShareType=8&clientType=64&boardsize=19&uid=500275995&report=0"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 2,
+        "table": "'3-2",
+        "black_player": "王以诺",
+        "black_team": "香港中文大学（深圳）一队",
+        "white_player": "杨子言",
+        "white_team": "华南农业大学一队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 2,
+        "table": "'3-3",
+        "black_player": "郑之灏",
+        "black_team": "华南农业大学一队",
+        "white_player": "付涵一",
+        "white_team": "香港中文大学（深圳）一队",
+        "result": "白弃权胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 3,
+        "table": "'1-1",
+        "black_player": "谢玄烨",
+        "black_team": "深圳大学一队",
+        "white_player": "曾子荣",
+        "white_team": "香港中文大学（深圳）一队",
+        "result": "https://h5.foxwq.com/yehunewshare/?chessid=1794642149070001371&title=&desc=%E6%97%A0%E5%90%8D%E6%9E%AA%E7%A5%9E%20VS%20%E8%B0%A2%E7%8E%84%E7%83%A8&catelog=8&statisticsShareType=8&clientType=64&boardsize=19&uid=500275995&report=0"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 3,
+        "table": "'1-2",
+        "black_player": "王以诺",
+        "black_team": "香港中文大学（深圳）一队",
+        "white_player": "赵芸霆",
+        "white_team": "深圳大学一队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 3,
+        "table": "'1-3",
+        "black_player": "王骏宸",
+        "black_team": "深圳大学一队",
+        "white_player": "付涵一",
+        "white_team": "香港中文大学（深圳）一队",
+        "result": "https://home.yikeweiqi.com/mobile.html#/sgf/detail?id=14467759&type=0"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 4,
+        "table": "'3-1",
+        "black_player": "曾子荣",
+        "black_team": "香港中文大学（深圳）一队",
+        "white_player": "梁嘉涛",
+        "white_team": "广东工业大学二队",
+        "result": "https://h5.foxwq.com/yehunewshare/?chessid=1794649988070001501&title=&desc=%E6%A2%81%E5%98%89%E6%B6%9B%20VS%20%E6%97%A0%E5%90%8D%E6%9E%AA%E7%A5%9E&catelog=8&statisticsShareType=8&clientType=64&boardsize=19&uid=500275995&report=0"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 4,
+        "table": "'3-2",
+        "black_player": "陈烨铠",
+        "black_team": "广东工业大学二队",
+        "white_player": "王以诺",
+        "white_team": "香港中文大学（深圳）一队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 4,
+        "table": "'3-3",
+        "black_player": "付涵一",
+        "black_team": "香港中文大学（深圳）一队",
+        "white_player": "林梓涵",
+        "white_team": "广东工业大学二队",
+        "result": "https://home.yikeweiqi.com/mobile.html#/sgf/detail?id=14467937&type=0"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 5,
+        "table": "'2-1",
+        "black_player": "郭子豪",
+        "black_team": "广州城市理工学院一队",
+        "white_player": "曾子荣",
+        "white_team": "香港中文大学（深圳）一队",
+        "result": "https://h5.foxwq.com/yehunewshare/?chessid=1794709147070001867&title=&desc=%E6%97%A0%E5%90%8D%E6%9E%AA%E7%A5%9E%20VS%20%E9%83%AD%E5%AD%90%E8%B1%AA&catelog=8&statisticsShareType=8&clientType=64&boardsize=19&uid=500275995&report=0"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 5,
+        "table": "'2-2",
+        "black_player": "王以诺",
+        "black_team": "香港中文大学（深圳）一队",
+        "white_player": "孟炜",
+        "white_team": "广州城市理工学院一队",
+        "result": "https://home.yikeweiqi.com/mobile.html#/sgf/detail?id=14468672&type=0"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 5,
+        "table": "'2-3",
+        "black_player": "林潇宇",
+        "black_team": "广州城市理工学院一队",
+        "white_player": "付涵一",
+        "white_team": "香港中文大学（深圳）一队",
+        "result": "https://home.yikeweiqi.com/mobile.html#/sgf/detail?id=14468580&type=0"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 6,
+        "table": "'3-1",
+        "black_player": "张予墨",
+        "black_team": "华南理工大学一队",
+        "white_player": "曾子荣",
+        "white_team": "香港中文大学（深圳）一队",
+        "result": "https://h5.foxwq.com/yehunewshare/?chessid=1794715892070001027&title=&desc=%E6%97%A0%E5%90%8D%E6%9E%AA%E7%A5%9E%20VS%20%E5%BC%A0%E4%BA%88%E5%A2%A8&catelog=8&statisticsShareType=8&clientType=64&boardsize=19&uid=500275995&report=0"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 6,
+        "table": "'3-2",
+        "black_player": "王以诺",
+        "black_team": "香港中文大学（深圳）一队",
+        "white_player": "安修远",
+        "white_team": "华南理工大学一队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 6,
+        "table": "'3-3",
+        "black_player": "伍君儒",
+        "black_team": "华南理工大学一队",
+        "white_player": "付涵一",
+        "white_team": "香港中文大学（深圳）一队",
+        "result": "https://home.yikeweiqi.com/mobile.html#/sgf/detail?id=14468779&type=0"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 7,
+        "table": "'3-1",
+        "black_player": "张路遥",
+        "black_team": "中山大学二队",
+        "white_player": "曾子荣",
+        "white_team": "香港中文大学（深圳）一队",
+        "result": "https://h5.foxwq.com/yehunewshare/?chessid=1794727432070001284&title=&desc=%E6%97%A0%E5%90%8D%E6%9E%AA%E7%A5%9E%20VS%20%E5%BC%A0%E8%B7%AF%E9%81%A5&catelog=8&statisticsShareType=8&clientType=64&boardsize=19&uid=500275995&report=0"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 7,
+        "table": "'3-2",
+        "black_player": "王以诺",
+        "black_team": "香港中文大学（深圳）一队",
+        "white_player": "李梓铭",
+        "white_team": "中山大学二队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 7,
+        "table": "'3-3",
+        "black_player": "姚新阳",
+        "black_team": "中山大学二队",
+        "white_player": "付涵一",
+        "white_team": "香港中文大学（深圳）一队",
+        "result": "https://home.yikeweiqi.com/mobile.html#/sgf/detail?id=14469030&type=0"
+      }
+    ],
+    "192": [
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 1,
+        "table": "'12-1",
+        "black_player": "王栋杉",
+        "black_team": "香港中文大学（深圳）三队",
+        "white_player": "卢秉尧",
+        "white_team": "南方医科大学四队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 1,
+        "table": "'12-2",
+        "black_player": "张景杰",
+        "black_team": "南方医科大学四队",
+        "white_player": "陈兆熙",
+        "white_team": "香港中文大学（深圳）三队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 1,
+        "table": "'12-3",
+        "black_player": "汪秉泽",
+        "black_team": "香港中文大学（深圳）三队",
+        "white_player": "刘瀚彬",
+        "white_team": "南方医科大学四队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 1,
+        "table": "'17-1",
+        "black_player": "蔡予诚",
+        "black_team": "香港中文大学（深圳）四队",
+        "white_player": "贺锦鹏",
+        "white_team": "广东工业大学五队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 1,
+        "table": "'17-2",
+        "black_player": "陈诚扬",
+        "black_team": "广东工业大学五队",
+        "white_player": "刘皓伦",
+        "white_team": "香港中文大学（深圳）四队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 1,
+        "table": "'17-3",
+        "black_player": "谢一飞",
+        "black_team": "香港中文大学（深圳）四队",
+        "white_player": "彭彦钧",
+        "white_team": "广东工业大学五队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 1,
+        "table": "'2-1",
+        "black_player": "蔡逸思",
+        "black_team": "广东岭南职业技术学院一队",
+        "white_player": "杭知学",
+        "white_team": "香港中文大学（深圳）五队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 1,
+        "table": "'2-2",
+        "black_player": "庞凯文",
+        "black_team": "香港中文大学（深圳）五队",
+        "white_player": "叶梓琪",
+        "white_team": "广东岭南职业技术学院一队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 1,
+        "table": "'2-3",
+        "black_player": "吴宇杰",
+        "black_team": "广东岭南职业技术学院一队",
+        "white_player": "赵蔚卿",
+        "white_team": "香港中文大学（深圳）五队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 1,
+        "table": "'34-1",
+        "black_player": "陈可昕",
+        "black_team": "暨南大学三队",
+        "white_player": "郑杰瑞",
+        "white_team": "香港中文大学（深圳）三队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 1,
+        "table": "'34-2",
+        "black_player": "程博涵",
+        "black_team": "香港中文大学（深圳）三队",
+        "white_player": "王雅萱",
+        "white_team": "暨南大学三队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 1,
+        "table": "'34-3",
+        "black_player": "王子康",
+        "black_team": "暨南大学三队",
+        "white_player": "罗钰林",
+        "white_team": "香港中文大学（深圳）三队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 2,
+        "table": "'1-1",
+        "black_player": "郑杰瑞",
+        "black_team": "香港中文大学（深圳）三队",
+        "white_player": "杜鸣亮",
+        "white_team": "南方科技大学一队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 2,
+        "table": "'1-2",
+        "black_player": "张泰铭",
+        "black_team": "南方科技大学一队",
+        "white_player": "程博涵",
+        "white_team": "香港中文大学（深圳）三队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 2,
+        "table": "'1-3",
+        "black_player": "罗钰林",
+        "black_team": "香港中文大学（深圳）三队",
+        "white_player": "陈一戈",
+        "white_team": "南方科技大学一队",
+        "result": "https://m.19x19.com/app/dark/zh/sgf/92745167"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 2,
+        "table": "'10-1",
+        "black_player": "吴昭莹",
+        "black_team": "广东财经大学一队",
+        "white_player": "蔡予诚",
+        "white_team": "香港中文大学（深圳）四队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 2,
+        "table": "'10-2",
+        "black_player": "刘皓伦",
+        "black_team": "香港中文大学（深圳）四队",
+        "white_player": "袁仕铧",
+        "white_team": "广东财经大学一队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 2,
+        "table": "'10-3",
+        "black_player": "梁子泓",
+        "black_team": "广东财经大学一队",
+        "white_player": "谢一飞",
+        "white_team": "香港中文大学（深圳）四队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 2,
+        "table": "'12-1",
+        "black_player": "孙赫男",
+        "black_team": "暨南大学二队",
+        "white_player": "王栋杉",
+        "white_team": "香港中文大学（深圳）三队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 2,
+        "table": "'12-2",
+        "black_player": "陈兆熙",
+        "black_team": "香港中文大学（深圳）三队",
+        "white_player": "赵一硕",
+        "white_team": "暨南大学二队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 2,
+        "table": "'12-3",
+        "black_player": "汪子涵",
+        "black_team": "暨南大学二队",
+        "white_player": "汪秉泽",
+        "white_team": "香港中文大学（深圳）三队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 2,
+        "table": "'17-1",
+        "black_player": "杭知学",
+        "black_team": "香港中文大学（深圳）五队",
+        "white_player": "肖伯涵",
+        "white_team": "广东工业大学一队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 2,
+        "table": "'17-2",
+        "black_player": "钟明宸",
+        "black_team": "广东工业大学一队",
+        "white_player": "庞凯文",
+        "white_team": "香港中文大学（深圳）五队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 2,
+        "table": "'17-3",
+        "black_player": "赵蔚卿",
+        "black_team": "香港中文大学（深圳）五队",
+        "white_player": "邱梓祺",
+        "white_team": "广东工业大学一队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 3,
+        "table": "'11-1",
+        "black_player": "傅炫俊",
+        "black_team": "深圳技术大学二队",
+        "white_player": "杭知学",
+        "white_team": "香港中文大学（深圳）五队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 3,
+        "table": "'11-2",
+        "black_player": "庞凯文",
+        "black_team": "香港中文大学（深圳）五队",
+        "white_player": "梅泽楷",
+        "white_team": "深圳技术大学二队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 3,
+        "table": "'11-3",
+        "black_player": "蔡铠睿",
+        "black_team": "深圳技术大学二队",
+        "white_player": "赵蔚卿",
+        "white_team": "香港中文大学（深圳）五队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 3,
+        "table": "'17-1",
+        "black_player": "蔡予诚",
+        "black_team": "香港中文大学（深圳）四队",
+        "white_player": "潘正涵",
+        "white_team": "广东药科大学一队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 3,
+        "table": "'17-2",
+        "black_player": "邓尧夫",
+        "black_team": "广东药科大学一队",
+        "white_player": "刘皓伦",
+        "white_team": "香港中文大学（深圳）四队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 3,
+        "table": "'17-3",
+        "black_player": "谢一飞",
+        "black_team": "香港中文大学（深圳）四队",
+        "white_player": "赵珠正",
+        "white_team": "广东药科大学一队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 3,
+        "table": "'27-1",
+        "black_player": "曾建瑜",
+        "black_team": "广东邮电职业技术学院一队",
+        "white_player": "郑杰瑞",
+        "white_team": "香港中文大学（深圳）三队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 3,
+        "table": "'27-2",
+        "black_player": "程博涵",
+        "black_team": "香港中文大学（深圳）三队",
+        "white_player": "莫立峰",
+        "white_team": "广东邮电职业技术学院一队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 3,
+        "table": "'27-3",
+        "black_player": "欧怡晴",
+        "black_team": "广东邮电职业技术学院一队",
+        "white_player": "罗钰林",
+        "white_team": "香港中文大学（深圳）三队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 3,
+        "table": "'3-1",
+        "black_player": "王栋杉",
+        "black_team": "香港中文大学（深圳）三队",
+        "white_player": "吕浩",
+        "white_team": "深圳技术大学一队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 3,
+        "table": "'3-2",
+        "black_player": "朱依玖",
+        "black_team": "深圳技术大学一队",
+        "white_player": "陈兆熙",
+        "white_team": "香港中文大学（深圳）三队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 3,
+        "table": "'3-3",
+        "black_player": "汪秉泽",
+        "black_team": "香港中文大学（深圳）三队",
+        "white_player": "唐祖勋",
+        "white_team": "深圳技术大学一队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 4,
+        "table": "'12-1",
+        "black_player": "吕思达",
+        "black_team": "南方科技大学三队",
+        "white_player": "蔡予诚",
+        "white_team": "香港中文大学（深圳）四队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 4,
+        "table": "'12-2",
+        "black_player": "刘皓伦",
+        "black_team": "香港中文大学（深圳）四队",
+        "white_player": "周道勤",
+        "white_team": "南方科技大学三队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 4,
+        "table": "'12-3",
+        "black_player": "蒋成武",
+        "black_team": "南方科技大学三队",
+        "white_player": "谢一飞",
+        "white_team": "香港中文大学（深圳）四队",
+        "result": "白胜1.25子"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 4,
+        "table": "'14-1",
+        "black_player": "梁博文",
+        "black_team": "深圳大学三队",
+        "white_player": "王栋杉",
+        "white_team": "香港中文大学（深圳）三队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 4,
+        "table": "'14-2",
+        "black_player": "陈兆熙",
+        "black_team": "香港中文大学（深圳）三队",
+        "white_player": "殷嘉乐",
+        "white_team": "深圳大学三队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 4,
+        "table": "'14-3",
+        "black_player": "温碧莹",
+        "black_team": "深圳大学三队",
+        "white_player": "汪秉泽",
+        "white_team": "香港中文大学（深圳）三队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 4,
+        "table": "'18-1",
+        "black_player": "杭知学",
+        "black_team": "香港中文大学（深圳）五队",
+        "white_player": "周扬迪",
+        "white_team": "惠州学院一队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 4,
+        "table": "'18-2",
+        "black_player": "郭子昂",
+        "black_team": "惠州学院一队",
+        "white_player": "庞凯文",
+        "white_team": "香港中文大学（深圳）五队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 4,
+        "table": "'18-3",
+        "black_player": "赵蔚卿",
+        "black_team": "香港中文大学（深圳）五队",
+        "white_player": "黄子墨",
+        "white_team": "惠州学院一队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 4,
+        "table": "'5-1",
+        "black_player": "陈熹民",
+        "black_team": "南方科技大学二队",
+        "white_player": "郑杰瑞",
+        "white_team": "香港中文大学（深圳）三队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 4,
+        "table": "'5-2",
+        "black_player": "程博涵",
+        "black_team": "香港中文大学（深圳）三队",
+        "white_player": "吴唐子",
+        "white_team": "南方科技大学二队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-13T16:00:00.000Z",
+        "round": 4,
+        "table": "'5-3",
+        "black_player": "刘悠然",
+        "black_team": "南方科技大学二队",
+        "white_player": "罗钰林",
+        "white_team": "香港中文大学（深圳）三队",
+        "result": "黑胜1.75子"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 5,
+        "table": "'11-1",
+        "black_player": "龙泉",
+        "black_team": "广州城市理工学院二队",
+        "white_player": "郑杰瑞",
+        "white_team": "香港中文大学（深圳）三队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 5,
+        "table": "'11-2",
+        "black_player": "程博涵",
+        "black_team": "香港中文大学（深圳）三队",
+        "white_player": "饶正嘉",
+        "white_team": "广州城市理工学院二队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 5,
+        "table": "'11-3",
+        "black_player": "苏枫逸",
+        "black_team": "广州城市理工学院二队",
+        "white_player": "罗钰林",
+        "white_team": "香港中文大学（深圳）三队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 5,
+        "table": "'18-1",
+        "black_player": "蔡予诚",
+        "black_team": "香港中文大学（深圳）四队",
+        "white_player": "郑誉",
+        "white_team": "广东轻工职业技术大学三队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 5,
+        "table": "'18-2",
+        "black_player": "周俊豪",
+        "black_team": "广东轻工职业技术大学三队",
+        "white_player": "刘皓伦",
+        "white_team": "香港中文大学（深圳）四队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 5,
+        "table": "'18-3",
+        "black_player": "谢一飞",
+        "black_team": "香港中文大学（深圳）四队",
+        "white_player": "孙世伟",
+        "white_team": "广东轻工职业技术大学三队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 5,
+        "table": "'3-1",
+        "black_player": "杭知学",
+        "black_team": "香港中文大学（深圳）五队",
+        "white_player": "陈熹民",
+        "white_team": "南方科技大学二队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 5,
+        "table": "'3-2",
+        "black_player": "吴唐子",
+        "black_team": "南方科技大学二队",
+        "white_player": "庞凯文",
+        "white_team": "香港中文大学（深圳）五队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 5,
+        "table": "'3-3",
+        "black_player": "赵蔚卿",
+        "black_team": "香港中文大学（深圳）五队",
+        "white_player": "刘悠然",
+        "white_team": "南方科技大学二队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 5,
+        "table": "'6-1",
+        "black_player": "王栋杉",
+        "black_team": "香港中文大学（深圳）三队",
+        "white_player": "吴昭莹",
+        "white_team": "广东财经大学一队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 5,
+        "table": "'6-2",
+        "black_player": "袁仕铧",
+        "black_team": "广东财经大学一队",
+        "white_player": "陈兆熙",
+        "white_team": "香港中文大学（深圳）三队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 5,
+        "table": "'6-3",
+        "black_player": "汪秉泽",
+        "black_team": "香港中文大学（深圳）三队",
+        "white_player": "梁子泓",
+        "white_team": "广东财经大学一队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 6,
+        "table": "'14-1",
+        "black_player": "蔡予诚",
+        "black_team": "香港中文大学（深圳）四队",
+        "white_player": "孙赫男",
+        "white_team": "暨南大学二队",
+        "result": "黑胜2.75子"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 6,
+        "table": "'14-2",
+        "black_player": "赵一硕",
+        "black_team": "暨南大学二队",
+        "white_player": "刘皓伦",
+        "white_team": "香港中文大学（深圳）四队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 6,
+        "table": "'14-3",
+        "black_player": "谢一飞",
+        "black_team": "香港中文大学（深圳）四队",
+        "white_player": "汪子涵",
+        "white_team": "暨南大学二队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 6,
+        "table": "'17-1",
+        "black_player": "杭知学",
+        "black_team": "香港中文大学（深圳）五队",
+        "white_player": "熊毅",
+        "white_team": "广州城市理工学院三队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 6,
+        "table": "'17-2",
+        "black_player": "郄钦荣",
+        "black_team": "广州城市理工学院三队",
+        "white_player": "庞凯文",
+        "white_team": "香港中文大学（深圳）五队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 6,
+        "table": "'17-3",
+        "black_player": "赵蔚卿",
+        "black_team": "香港中文大学（深圳）五队",
+        "white_player": "周梓楠",
+        "white_team": "广州城市理工学院三队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 6,
+        "table": "'2-1",
+        "black_player": "郑杰瑞",
+        "black_team": "香港中文大学（深圳）三队",
+        "white_player": "常嘉祯",
+        "white_team": "北师香港浸会大学一队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 6,
+        "table": "'2-2",
+        "black_player": "潘奕臻",
+        "black_team": "北师香港浸会大学一队",
+        "white_player": "程博涵",
+        "white_team": "香港中文大学（深圳）三队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 6,
+        "table": "'2-3",
+        "black_player": "罗钰林",
+        "black_team": "香港中文大学（深圳）三队",
+        "white_player": "曾珏伦",
+        "white_team": "北师香港浸会大学一队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 6,
+        "table": "'5-1",
+        "black_player": "阎之昊",
+        "black_team": "北京师范大学珠海校区",
+        "white_player": "王栋杉",
+        "white_team": "香港中文大学（深圳）三队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 6,
+        "table": "'5-2",
+        "black_player": "陈兆熙",
+        "black_team": "香港中文大学（深圳）三队",
+        "white_player": "何杉",
+        "white_team": "北京师范大学珠海校区",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 6,
+        "table": "'5-3",
+        "black_player": "孟睿安",
+        "black_team": "北京师范大学珠海校区",
+        "white_player": "汪秉泽",
+        "white_team": "香港中文大学（深圳）三队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 7,
+        "table": "'4-1",
+        "black_player": "田雨阳",
+        "black_team": "北师香港浸会大学三队",
+        "white_player": "郑杰瑞",
+        "white_team": "香港中文大学（深圳）三队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 7,
+        "table": "'4-2",
+        "black_player": "程博涵",
+        "black_team": "香港中文大学（深圳）三队",
+        "white_player": "任彦恺",
+        "white_team": "北师香港浸会大学三队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 7,
+        "table": "'4-3",
+        "black_player": "王玥",
+        "black_team": "北师香港浸会大学三队",
+        "white_player": "罗钰林",
+        "white_team": "香港中文大学（深圳）三队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 7,
+        "table": "'5-1",
+        "black_player": "谭凯航",
+        "black_team": "华南理工大学四队",
+        "white_player": "杭知学",
+        "white_team": "香港中文大学（深圳）五队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 7,
+        "table": "'5-2",
+        "black_player": "庞凯文",
+        "black_team": "香港中文大学（深圳）五队",
+        "white_player": "罗梓皓",
+        "white_team": "华南理工大学四队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 7,
+        "table": "'5-3",
+        "black_player": "王景鸣",
+        "black_team": "华南理工大学四队",
+        "white_player": "赵蔚卿",
+        "white_team": "香港中文大学（深圳）五队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 7,
+        "table": "'7-1",
+        "black_player": "王栋杉",
+        "black_team": "香港中文大学（深圳）三队",
+        "white_player": "谭君坦",
+        "white_team": "深圳大学二队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 7,
+        "table": "'7-2",
+        "black_player": "李崧睿",
+        "black_team": "深圳大学二队",
+        "white_player": "陈兆熙",
+        "white_team": "香港中文大学（深圳）三队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 7,
+        "table": "'7-3",
+        "black_player": "汪秉泽",
+        "black_team": "香港中文大学（深圳）三队",
+        "white_player": "刘煜峰",
+        "white_team": "深圳大学二队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 7,
+        "table": "'8-1",
+        "black_player": "蔡予诚",
+        "black_team": "香港中文大学（深圳）四队",
+        "white_player": "韩一鸣",
+        "white_team": "中山大学四队",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 7,
+        "table": "'8-2",
+        "black_player": "唐烨",
+        "black_team": "中山大学四队",
+        "white_player": "刘皓伦",
+        "white_team": "香港中文大学（深圳）四队",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-14T16:00:00.000Z",
+        "round": 7,
+        "table": "'8-3",
+        "black_player": "谢一飞",
+        "black_team": "香港中文大学（深圳）四队",
+        "white_player": "卢其榕",
+        "white_team": "中山大学四队",
         "result": "黑中盘胜"
       }
     ]
