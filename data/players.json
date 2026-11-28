@@ -498,15 +498,15 @@
       },
       {
         "year": 2026,
-        "total_wins": "24",
-        "total_losses": "4",
-        "win_rate": "85.71"
+        "total_wins": "29",
+        "total_losses": "5",
+        "win_rate": "85.29"
       },
       {
         "year": null,
-        "total_wins": "134",
-        "total_losses": "32",
-        "win_rate": "80.72"
+        "total_wins": "139",
+        "total_losses": "33",
+        "win_rate": "80.81"
       }
     ],
     "3": [
@@ -536,15 +536,15 @@
       },
       {
         "year": 2026,
-        "total_wins": "42",
-        "total_losses": "38",
-        "win_rate": "52.50"
+        "total_wins": "47",
+        "total_losses": "39",
+        "win_rate": "54.65"
       },
       {
         "year": null,
-        "total_wins": "198",
-        "total_losses": "181",
-        "win_rate": "52.24"
+        "total_wins": "203",
+        "total_losses": "182",
+        "win_rate": "52.73"
       }
     ],
     "4": [
@@ -1692,15 +1692,15 @@
       },
       {
         "year": 2026,
-        "total_wins": "46",
-        "total_losses": "17",
-        "win_rate": "73.02"
+        "total_wins": "50",
+        "total_losses": "19",
+        "win_rate": "72.46"
       },
       {
         "year": null,
-        "total_wins": "196",
-        "total_losses": "94",
-        "win_rate": "67.59"
+        "total_wins": "200",
+        "total_losses": "96",
+        "win_rate": "67.57"
       }
     ],
     "54": [
@@ -1780,15 +1780,15 @@
       },
       {
         "year": 2026,
-        "total_wins": "27",
-        "total_losses": "27",
+        "total_wins": "30",
+        "total_losses": "30",
         "win_rate": "50.00"
       },
       {
         "year": null,
-        "total_wins": "30",
-        "total_losses": "36",
-        "win_rate": "45.45"
+        "total_wins": "33",
+        "total_losses": "39",
+        "win_rate": "45.83"
       }
     ],
     "60": [
@@ -4299,6 +4299,18 @@
     ],
     "2": [
       {
+        "opponent": "史济东",
+        "total_win": "3",
+        "total_lose": "0",
+        "total_game": 3
+      },
+      {
+        "opponent": "丁泽洋",
+        "total_win": "3",
+        "total_lose": "0",
+        "total_game": 3
+      },
+      {
         "opponent": "郭子安",
         "total_win": "3",
         "total_lose": "0",
@@ -4308,6 +4320,12 @@
         "opponent": "丁弋洋",
         "total_win": "3",
         "total_lose": "0",
+        "total_game": 3
+      },
+      {
+        "opponent": "张予儒",
+        "total_win": "1",
+        "total_lose": "2",
         "total_game": 3
       },
       {
@@ -4353,18 +4371,6 @@
         "total_game": 2
       },
       {
-        "opponent": "史济东",
-        "total_win": "2",
-        "total_lose": "0",
-        "total_game": 2
-      },
-      {
-        "opponent": "丁泽洋",
-        "total_win": "2",
-        "total_lose": "0",
-        "total_game": 2
-      },
-      {
         "opponent": "彭天佐",
         "total_win": "2",
         "total_lose": "0",
@@ -4372,12 +4378,6 @@
       },
       {
         "opponent": "欧阳希昶",
-        "total_win": "1",
-        "total_lose": "1",
-        "total_game": 2
-      },
-      {
-        "opponent": "张予儒",
         "total_win": "1",
         "total_lose": "1",
         "total_game": 2
@@ -4393,6 +4393,24 @@
         "total_win": "0",
         "total_lose": "2",
         "total_game": 2
+      },
+      {
+        "opponent": "杨千贤",
+        "total_win": "1",
+        "total_lose": "0",
+        "total_game": 1
+      },
+      {
+        "opponent": "周智航",
+        "total_win": "1",
+        "total_lose": "0",
+        "total_game": 1
+      },
+      {
+        "opponent": "吴兆铮",
+        "total_win": "1",
+        "total_lose": "0",
+        "total_game": 1
       },
       {
         "opponent": "田和鑫",
@@ -5225,6 +5243,12 @@
         "total_game": 2
       },
       {
+        "opponent": "李洋译",
+        "total_win": "2",
+        "total_lose": "0",
+        "total_game": 2
+      },
+      {
         "opponent": "林潇宇",
         "total_win": "1",
         "total_lose": "1",
@@ -5349,6 +5373,30 @@
         "total_win": "0",
         "total_lose": "2",
         "total_game": 2
+      },
+      {
+        "opponent": "庄佳",
+        "total_win": "1",
+        "total_lose": "0",
+        "total_game": 1
+      },
+      {
+        "opponent": "蔡锴睿",
+        "total_win": "1",
+        "total_lose": "0",
+        "total_game": 1
+      },
+      {
+        "opponent": "吕浩",
+        "total_win": "1",
+        "total_lose": "0",
+        "total_game": 1
+      },
+      {
+        "opponent": "卢玥希",
+        "total_win": "1",
+        "total_lose": "0",
+        "total_game": 1
       },
       {
         "opponent": "金梦佳",
@@ -6137,12 +6185,6 @@
         "total_game": 1
       },
       {
-        "opponent": "李洋译",
-        "total_win": "1",
-        "total_lose": "0",
-        "total_game": 1
-      },
-      {
         "opponent": "曾展文",
         "total_win": "1",
         "total_lose": "0",
@@ -6428,6 +6470,12 @@
         "opponent": "赵家乐",
         "total_win": "1",
         "total_lose": "0",
+        "total_game": 1
+      },
+      {
+        "opponent": "李展新",
+        "total_win": "0",
+        "total_lose": "1",
         "total_game": 1
       },
       {
@@ -18135,6 +18183,12 @@
         "total_game": 3
       },
       {
+        "opponent": "曾子荣",
+        "total_win": "0",
+        "total_lose": "3",
+        "total_game": 3
+      },
+      {
         "opponent": "史济东",
         "total_win": "0",
         "total_lose": "3",
@@ -18243,6 +18297,12 @@
         "total_game": 2
       },
       {
+        "opponent": "张予儒",
+        "total_win": "0",
+        "total_lose": "2",
+        "total_game": 2
+      },
+      {
         "opponent": "徐乾灏",
         "total_win": "0",
         "total_lose": "2",
@@ -18261,16 +18321,34 @@
         "total_game": 2
       },
       {
-        "opponent": "曾子荣",
-        "total_win": "0",
-        "total_lose": "2",
-        "total_game": 2
-      },
-      {
         "opponent": "",
         "total_win": "4",
         "total_lose": "0",
         "total_game": 4
+      },
+      {
+        "opponent": "吴兆铮",
+        "total_win": "1",
+        "total_lose": "0",
+        "total_game": 1
+      },
+      {
+        "opponent": "张子晨",
+        "total_win": "1",
+        "total_lose": "0",
+        "total_game": 1
+      },
+      {
+        "opponent": "杨千贤",
+        "total_win": "1",
+        "total_lose": "0",
+        "total_game": 1
+      },
+      {
+        "opponent": "周智航",
+        "total_win": "1",
+        "total_lose": "0",
+        "total_game": 1
       },
       {
         "opponent": "李俊乐",
@@ -19353,12 +19431,6 @@
         "total_game": 1
       },
       {
-        "opponent": "张予儒",
-        "total_win": "0",
-        "total_lose": "1",
-        "total_game": 1
-      },
-      {
         "opponent": "郑之灏",
         "total_win": "0",
         "total_lose": "1",
@@ -20131,6 +20203,24 @@
     "58": [],
     "59": [
       {
+        "opponent": "李坤榕",
+        "total_win": "1",
+        "total_lose": "0",
+        "total_game": 1
+      },
+      {
+        "opponent": "陈景乐",
+        "total_win": "1",
+        "total_lose": "0",
+        "total_game": 1
+      },
+      {
+        "opponent": "傅炫俊",
+        "total_win": "1",
+        "total_lose": "0",
+        "total_game": 1
+      },
+      {
         "opponent": "王子康",
         "total_win": "1",
         "total_lose": "0",
@@ -20308,6 +20398,24 @@
         "opponent": "邓彦均",
         "total_win": "1",
         "total_lose": "0",
+        "total_game": 1
+      },
+      {
+        "opponent": "詹坤毅",
+        "total_win": "0",
+        "total_lose": "1",
+        "total_game": 1
+      },
+      {
+        "opponent": "张泰铭",
+        "total_win": "0",
+        "total_lose": "1",
+        "total_game": 1
+      },
+      {
+        "opponent": "李行言",
+        "total_win": "0",
+        "total_lose": "1",
         "total_game": 1
       },
       {
@@ -27373,6 +27481,60 @@
         "round": 6
       },
       {
+        "date": "2026-11-25T16:00:00.000Z",
+        "name": "曾子荣",
+        "opponent": "杨千贤",
+        "result": "胜",
+        "competition": "深圳X9高校院所联盟比赛",
+        "edition": 4,
+        "round": 1
+      },
+      {
+        "date": "2026-11-25T16:00:00.000Z",
+        "name": "曾子荣",
+        "opponent": "张予儒",
+        "result": "负",
+        "competition": "深圳X9高校院所联盟比赛",
+        "edition": 4,
+        "round": 2
+      },
+      {
+        "date": "2026-11-25T16:00:00.000Z",
+        "name": "曾子荣",
+        "opponent": "周智航",
+        "result": "胜",
+        "competition": "深圳X9高校院所联盟比赛",
+        "edition": 4,
+        "round": 3
+      },
+      {
+        "date": "2026-11-25T16:00:00.000Z",
+        "name": "曾子荣",
+        "opponent": "丁泽洋",
+        "result": "胜",
+        "competition": "深圳X9高校院所联盟比赛",
+        "edition": 4,
+        "round": 4
+      },
+      {
+        "date": "2026-11-25T16:00:00.000Z",
+        "name": "曾子荣",
+        "opponent": "吴兆铮",
+        "result": "胜",
+        "competition": "深圳X9高校院所联盟比赛",
+        "edition": 4,
+        "round": 5
+      },
+      {
+        "date": "2026-11-26T16:00:00.000Z",
+        "name": "曾子荣",
+        "opponent": "史济东",
+        "result": "胜",
+        "competition": "深圳X9高校院所联盟比赛",
+        "edition": 4,
+        "round": 6
+      },
+      {
         "date": "2023-12-22T16:00:00.000Z",
         "name": "曾子荣",
         "opponent": "柯铭芝",
@@ -30262,6 +30424,60 @@
         "competition": "深圳X9高校院所联盟比赛",
         "edition": 3,
         "round": 5
+      },
+      {
+        "date": "2026-11-25T16:00:00.000Z",
+        "name": "付涵一",
+        "opponent": "庄佳",
+        "result": "胜",
+        "competition": "深圳X9高校院所联盟比赛",
+        "edition": 4,
+        "round": 1
+      },
+      {
+        "date": "2026-11-25T16:00:00.000Z",
+        "name": "付涵一",
+        "opponent": "蔡锴睿",
+        "result": "胜",
+        "competition": "深圳X9高校院所联盟比赛",
+        "edition": 4,
+        "round": 2
+      },
+      {
+        "date": "2026-11-25T16:00:00.000Z",
+        "name": "付涵一",
+        "opponent": "李洋译",
+        "result": "胜",
+        "competition": "深圳X9高校院所联盟比赛",
+        "edition": 4,
+        "round": 3
+      },
+      {
+        "date": "2026-11-25T16:00:00.000Z",
+        "name": "付涵一",
+        "opponent": "李展新",
+        "result": "负",
+        "competition": "深圳X9高校院所联盟比赛",
+        "edition": 4,
+        "round": 4
+      },
+      {
+        "date": "2026-11-25T16:00:00.000Z",
+        "name": "付涵一",
+        "opponent": "吕浩",
+        "result": "胜",
+        "competition": "深圳X9高校院所联盟比赛",
+        "edition": 4,
+        "round": 5
+      },
+      {
+        "date": "2026-11-26T16:00:00.000Z",
+        "name": "付涵一",
+        "opponent": "卢玥希",
+        "result": "胜",
+        "competition": "深圳X9高校院所联盟比赛",
+        "edition": 4,
+        "round": 6
       },
       {
         "date": "2025-04-19T16:00:00.000Z",
@@ -49636,6 +49852,60 @@
         "round": 5
       },
       {
+        "date": "2026-11-25T16:00:00.000Z",
+        "name": "丁泽洋",
+        "opponent": "吴兆铮",
+        "result": "胜",
+        "competition": "深圳X9高校院所联盟比赛",
+        "edition": 4,
+        "round": 1
+      },
+      {
+        "date": "2026-11-25T16:00:00.000Z",
+        "name": "丁泽洋",
+        "opponent": "张子晨",
+        "result": "胜",
+        "competition": "深圳X9高校院所联盟比赛",
+        "edition": 4,
+        "round": 2
+      },
+      {
+        "date": "2026-11-25T16:00:00.000Z",
+        "name": "丁泽洋",
+        "opponent": "张予儒",
+        "result": "负",
+        "competition": "深圳X9高校院所联盟比赛",
+        "edition": 4,
+        "round": 3
+      },
+      {
+        "date": "2026-11-25T16:00:00.000Z",
+        "name": "丁泽洋",
+        "opponent": "曾子荣",
+        "result": "负",
+        "competition": "深圳X9高校院所联盟比赛",
+        "edition": 4,
+        "round": 4
+      },
+      {
+        "date": "2026-11-25T16:00:00.000Z",
+        "name": "丁泽洋",
+        "opponent": "杨千贤",
+        "result": "胜",
+        "competition": "深圳X9高校院所联盟比赛",
+        "edition": 4,
+        "round": 5
+      },
+      {
+        "date": "2026-11-26T16:00:00.000Z",
+        "name": "丁泽洋",
+        "opponent": "周智航",
+        "result": "胜",
+        "competition": "深圳X9高校院所联盟比赛",
+        "edition": 4,
+        "round": 6
+      },
+      {
         "date": "2019-09-06T16:00:00.000Z",
         "name": "丁泽洋",
         "opponent": "何伟",
@@ -52056,6 +52326,60 @@
         "competition": "深圳联赛",
         "edition": 12,
         "round": 9
+      },
+      {
+        "date": "2026-11-25T16:00:00.000Z",
+        "name": "罗钰林",
+        "opponent": "詹坤毅",
+        "result": "负",
+        "competition": "深圳X9高校院所联盟比赛",
+        "edition": 4,
+        "round": 1
+      },
+      {
+        "date": "2026-11-25T16:00:00.000Z",
+        "name": "罗钰林",
+        "opponent": "李坤榕",
+        "result": "胜",
+        "competition": "深圳X9高校院所联盟比赛",
+        "edition": 4,
+        "round": 2
+      },
+      {
+        "date": "2026-11-25T16:00:00.000Z",
+        "name": "罗钰林",
+        "opponent": "张泰铭",
+        "result": "负",
+        "competition": "深圳X9高校院所联盟比赛",
+        "edition": 4,
+        "round": 3
+      },
+      {
+        "date": "2026-11-25T16:00:00.000Z",
+        "name": "罗钰林",
+        "opponent": "陈景乐",
+        "result": "胜",
+        "competition": "深圳X9高校院所联盟比赛",
+        "edition": 4,
+        "round": 4
+      },
+      {
+        "date": "2026-11-25T16:00:00.000Z",
+        "name": "罗钰林",
+        "opponent": "李行言",
+        "result": "负",
+        "competition": "深圳X9高校院所联盟比赛",
+        "edition": 4,
+        "round": 5
+      },
+      {
+        "date": "2026-11-26T16:00:00.000Z",
+        "name": "罗钰林",
+        "opponent": "傅炫俊",
+        "result": "胜",
+        "competition": "深圳X9高校院所联盟比赛",
+        "edition": 4,
+        "round": 6
       },
       {
         "date": "2025-11-07T16:00:00.000Z",
@@ -55210,6 +55534,11 @@
         "year": 2026,
         "competition": "第2届广东大学生联赛 (甲组)",
         "honor": "团体第3名|最佳一台"
+      },
+      {
+        "year": 2026,
+        "competition": "第4届深圳X9高校院所联盟比赛 (学生组)",
+        "honor": "个人第5名|团体第2名"
       }
     ],
     "3": [
@@ -55297,6 +55626,11 @@
         "year": 2026,
         "competition": "第2届广东大学生联赛 (甲组)",
         "honor": "团体第3名"
+      },
+      {
+        "year": 2026,
+        "competition": "第4届深圳X9高校院所联盟比赛 (学生组)",
+        "honor": "个人第6名|团体第2名"
       }
     ],
     "4": [
@@ -56169,6 +56503,11 @@
         "year": 2026,
         "competition": "第2届东莞团体联赛 (公开组)",
         "honor": "团体第4名"
+      },
+      {
+        "year": 2026,
+        "competition": "第4届深圳X9高校院所联盟比赛 (学生组)",
+        "honor": "团体第4名"
       }
     ],
     "54": [
@@ -56228,6 +56567,11 @@
       {
         "year": 2026,
         "competition": "第2届广东大学生联赛 (乙组)",
+        "honor": "团体第2名"
+      },
+      {
+        "year": 2026,
+        "competition": "第4届深圳X9高校院所联盟比赛 (学生组)",
         "honor": "团体第2名"
       }
     ],
