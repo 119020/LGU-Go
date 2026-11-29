@@ -1821,6 +1821,16 @@
         "location": "广东广州越秀",
         "total_round": 8,
         "source": "https://m.yunbisai.com/AgainstPlan/eventResult?id=221515&eventid=60278&groupid=297668&type=group"
+      },
+      {
+        "competition_id": 195,
+        "year": 2026,
+        "competition": "第40届 羊城晚报预选赛（公开组）",
+        "start_date": "2026-11-27T16:00:00.000Z",
+        "end_date": "2026-11-28T16:00:00.000Z",
+        "location": "广东广州越秀",
+        "total_round": 8,
+        "source": "https://m.yunbisai.com/AgainstPlan/eventResult?id=264147&eventid=73234&groupid=356984&type=group"
       }
     ],
     "40": [
@@ -38894,7 +38904,7 @@
         "black_team": "深圳大学",
         "white_player": "罗钰林",
         "white_team": "香港中文大学（深圳）",
-        "result": "黑中盘胜"
+        "result": "黑胜1.75子"
       },
       {
         "date": "2026-11-25T16:00:00.000Z",
@@ -38954,6 +38964,248 @@
         "black_team": "香港中文大学（深圳）",
         "white_player": "卢玥希",
         "white_team": "深圳大学",
+        "result": "黑中盘胜"
+      }
+    ],
+    "195": [
+      {
+        "date": "2026-11-27T16:00:00.000Z",
+        "round": 1,
+        "table": "'19",
+        "black_player": "罗钰林",
+        "black_team": "",
+        "white_player": "张甘泉",
+        "white_team": "",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-27T16:00:00.000Z",
+        "round": 1,
+        "table": "'24",
+        "black_player": "付涵一",
+        "black_team": "",
+        "white_player": "王天赐",
+        "white_team": "",
+        "result": "https://home.yikeweiqi.com/mobile.html#/sgf/detail?id=14481687&type=0"
+      },
+      {
+        "date": "2026-11-27T16:00:00.000Z",
+        "round": 1,
+        "table": "'4",
+        "black_player": "马睿雪",
+        "black_team": "",
+        "white_player": "黄浩航",
+        "white_team": "",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-27T16:00:00.000Z",
+        "round": 2,
+        "table": "'17",
+        "black_player": "付涵一",
+        "black_team": "",
+        "white_player": "陈俊宇",
+        "white_team": "",
+        "result": "https://home.yikeweiqi.com/mobile.html#/sgf/detail?id=14481785&type=0"
+      },
+      {
+        "date": "2026-11-27T16:00:00.000Z",
+        "round": 2,
+        "table": "'20",
+        "black_player": "陈泓远",
+        "black_team": "",
+        "white_player": "罗钰林",
+        "white_team": "",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-27T16:00:00.000Z",
+        "round": 2,
+        "table": "'56",
+        "black_player": "马睿雪",
+        "black_team": "",
+        "white_player": "崔定强",
+        "white_team": "",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-27T16:00:00.000Z",
+        "round": 3,
+        "table": "'16",
+        "black_player": "姚新阳",
+        "black_team": "",
+        "white_player": "马睿雪",
+        "white_team": "",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-27T16:00:00.000Z",
+        "round": 3,
+        "table": "'24",
+        "black_player": "罗钰林",
+        "black_team": "",
+        "white_player": "李芷颐",
+        "white_team": "",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-27T16:00:00.000Z",
+        "round": 3,
+        "table": "'27",
+        "black_player": "付涵一",
+        "black_team": "",
+        "white_player": "张前昱",
+        "white_team": "",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-27T16:00:00.000Z",
+        "round": 4,
+        "table": "'20",
+        "black_player": "付涵一",
+        "black_team": "",
+        "white_player": "何全",
+        "white_team": "",
+        "result": "https://home.yikeweiqi.com/mobile.html#/sgf/detail?id=14482288&type=0"
+      },
+      {
+        "date": "2026-11-27T16:00:00.000Z",
+        "round": 4,
+        "table": "'22",
+        "black_player": "钟金宏",
+        "black_team": "",
+        "white_player": "罗钰林",
+        "white_team": "",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-27T16:00:00.000Z",
+        "round": 4,
+        "table": "'28",
+        "black_player": "杨易臻",
+        "black_team": "",
+        "white_player": "马睿雪",
+        "white_team": "",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-28T16:00:00.000Z",
+        "round": 5,
+        "table": "'24",
+        "black_player": "王淇乐",
+        "black_team": "",
+        "white_player": "罗钰林",
+        "white_team": "",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-28T16:00:00.000Z",
+        "round": 5,
+        "table": "'28",
+        "black_player": "付涵一",
+        "black_team": "",
+        "white_player": "于鑫",
+        "white_team": "",
+        "result": "https://home.yikeweiqi.com/mobile.html#/sgf/detail?id=14482989&type=0"
+      },
+      {
+        "date": "2026-11-28T16:00:00.000Z",
+        "round": 5,
+        "table": "'6",
+        "black_player": "罗宇涵",
+        "black_team": "",
+        "white_player": "马睿雪",
+        "white_team": "",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-28T16:00:00.000Z",
+        "round": 6,
+        "table": "'10",
+        "black_player": "周上琛",
+        "black_team": "",
+        "white_player": "马睿雪",
+        "white_team": "",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-28T16:00:00.000Z",
+        "round": 6,
+        "table": "'21",
+        "black_player": "付涵一",
+        "black_team": "",
+        "white_player": "范皓嘉",
+        "white_team": "",
+        "result": "https://home.yikeweiqi.com/mobile.html#/sgf/detail?id=14483185&type=0"
+      },
+      {
+        "date": "2026-11-28T16:00:00.000Z",
+        "round": 6,
+        "table": "'24",
+        "black_player": "罗钰林",
+        "black_team": "",
+        "white_player": "佘浩南",
+        "white_team": "",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-28T16:00:00.000Z",
+        "round": 7,
+        "table": "'25",
+        "black_player": "杨子言",
+        "black_team": "",
+        "white_player": "罗钰林",
+        "white_team": "",
+        "result": "黑中盘胜"
+      },
+      {
+        "date": "2026-11-28T16:00:00.000Z",
+        "round": 7,
+        "table": "'28",
+        "black_player": "陈烨铠",
+        "black_team": "",
+        "white_player": "付涵一",
+        "white_team": "",
+        "result": "https://home.yikeweiqi.com/mobile.html#/sgf/detail?id=14483403&type=0"
+      },
+      {
+        "date": "2026-11-28T16:00:00.000Z",
+        "round": 7,
+        "table": "'9",
+        "black_player": "马睿雪",
+        "black_team": "",
+        "white_player": "陈思隽",
+        "white_team": "",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-28T16:00:00.000Z",
+        "round": 8,
+        "table": "'27",
+        "black_player": "陈肯",
+        "black_team": "",
+        "white_player": "马睿雪",
+        "white_team": "",
+        "result": "白中盘胜"
+      },
+      {
+        "date": "2026-11-28T16:00:00.000Z",
+        "round": 8,
+        "table": "'37",
+        "black_player": "付涵一",
+        "black_team": "",
+        "white_player": "李昊泽",
+        "white_team": "",
+        "result": "白弃权胜"
+      },
+      {
+        "date": "2026-11-28T16:00:00.000Z",
+        "round": 8,
+        "table": "'38",
+        "black_player": "漆小洛",
+        "black_team": "",
+        "white_player": "罗钰林",
+        "white_team": "",
         "result": "黑中盘胜"
       }
     ]

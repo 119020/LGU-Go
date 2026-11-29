@@ -536,15 +536,15 @@
       },
       {
         "year": 2026,
-        "total_wins": "47",
-        "total_losses": "39",
-        "win_rate": "54.65"
+        "total_wins": "50",
+        "total_losses": "44",
+        "win_rate": "53.19"
       },
       {
         "year": null,
-        "total_wins": "203",
-        "total_losses": "182",
-        "win_rate": "52.73"
+        "total_wins": "206",
+        "total_losses": "187",
+        "win_rate": "52.42"
       }
     ],
     "4": [
@@ -1642,15 +1642,15 @@
       },
       {
         "year": 2026,
-        "total_wins": "39",
-        "total_losses": "45",
-        "win_rate": "46.43"
+        "total_wins": "44",
+        "total_losses": "48",
+        "win_rate": "47.83"
       },
       {
         "year": null,
-        "total_wins": "140",
-        "total_losses": "111",
-        "win_rate": "55.78"
+        "total_wins": "145",
+        "total_losses": "114",
+        "win_rate": "55.98"
       }
     ],
     "53": [
@@ -1780,15 +1780,15 @@
       },
       {
         "year": 2026,
-        "total_wins": "30",
-        "total_losses": "30",
-        "win_rate": "50.00"
+        "total_wins": "33",
+        "total_losses": "35",
+        "win_rate": "48.53"
       },
       {
         "year": null,
-        "total_wins": "33",
-        "total_losses": "39",
-        "win_rate": "45.83"
+        "total_wins": "36",
+        "total_losses": "44",
+        "win_rate": "45.00"
       }
     ],
     "60": [
@@ -5231,6 +5231,12 @@
         "total_game": 3
       },
       {
+        "opponent": "何全",
+        "total_win": "0",
+        "total_lose": "3",
+        "total_game": 3
+      },
+      {
         "opponent": "易骏涵",
         "total_win": "2",
         "total_lose": "0",
@@ -5315,12 +5321,6 @@
         "total_game": 2
       },
       {
-        "opponent": "何全",
-        "total_win": "0",
-        "total_lose": "2",
-        "total_game": 2
-      },
-      {
         "opponent": "陈思隽",
         "total_win": "0",
         "total_lose": "2",
@@ -5373,6 +5373,42 @@
         "total_win": "0",
         "total_lose": "2",
         "total_game": 2
+      },
+      {
+        "opponent": "陈俊宇",
+        "total_win": "0",
+        "total_lose": "2",
+        "total_game": 2
+      },
+      {
+        "opponent": "范皓嘉",
+        "total_win": "0",
+        "total_lose": "2",
+        "total_game": 2
+      },
+      {
+        "opponent": "",
+        "total_win": "1",
+        "total_lose": "0",
+        "total_game": 1
+      },
+      {
+        "opponent": "王天赐",
+        "total_win": "1",
+        "total_lose": "0",
+        "total_game": 1
+      },
+      {
+        "opponent": "张前昱",
+        "total_win": "1",
+        "total_lose": "0",
+        "total_game": 1
+      },
+      {
+        "opponent": "于鑫",
+        "total_win": "1",
+        "total_lose": "0",
+        "total_game": 1
       },
       {
         "opponent": "庄佳",
@@ -6101,12 +6137,6 @@
         "total_game": 1
       },
       {
-        "opponent": "",
-        "total_win": "1",
-        "total_lose": "0",
-        "total_game": 1
-      },
-      {
         "opponent": "卢显宙",
         "total_win": "1",
         "total_lose": "0",
@@ -6470,6 +6500,18 @@
         "opponent": "赵家乐",
         "total_win": "1",
         "total_lose": "0",
+        "total_game": 1
+      },
+      {
+        "opponent": "陈烨铠",
+        "total_win": "0",
+        "total_lose": "1",
+        "total_game": 1
+      },
+      {
+        "opponent": "李昊泽",
+        "total_win": "0",
+        "total_lose": "1",
         "total_game": 1
       },
       {
@@ -7169,12 +7211,6 @@
         "total_game": 1
       },
       {
-        "opponent": "范皓嘉",
-        "total_win": "0",
-        "total_lose": "1",
-        "total_game": 1
-      },
-      {
         "opponent": "林润祺",
         "total_win": "0",
         "total_lose": "1",
@@ -7200,12 +7236,6 @@
       },
       {
         "opponent": "张秦盟",
-        "total_win": "0",
-        "total_lose": "1",
-        "total_game": 1
-      },
-      {
-        "opponent": "陈俊宇",
         "total_win": "0",
         "total_lose": "1",
         "total_game": 1
@@ -16963,6 +16993,36 @@
         "total_game": 1
       },
       {
+        "opponent": "崔定强",
+        "total_win": "1",
+        "total_lose": "0",
+        "total_game": 1
+      },
+      {
+        "opponent": "姚新阳",
+        "total_win": "1",
+        "total_lose": "0",
+        "total_game": 1
+      },
+      {
+        "opponent": "杨易臻",
+        "total_win": "1",
+        "total_lose": "0",
+        "total_game": 1
+      },
+      {
+        "opponent": "罗宇涵",
+        "total_win": "1",
+        "total_lose": "0",
+        "total_game": 1
+      },
+      {
+        "opponent": "陈肯",
+        "total_win": "1",
+        "total_lose": "0",
+        "total_game": 1
+      },
+      {
         "opponent": "孙浩轩",
         "total_win": "1",
         "total_lose": "0",
@@ -17644,6 +17704,24 @@
         "opponent": "何全",
         "total_win": "1",
         "total_lose": "0",
+        "total_game": 1
+      },
+      {
+        "opponent": "黄浩航",
+        "total_win": "0",
+        "total_lose": "1",
+        "total_game": 1
+      },
+      {
+        "opponent": "周上琛",
+        "total_win": "0",
+        "total_lose": "1",
+        "total_game": 1
+      },
+      {
+        "opponent": "陈思隽",
+        "total_win": "0",
+        "total_lose": "1",
         "total_game": 1
       },
       {
@@ -20203,6 +20281,24 @@
     "58": [],
     "59": [
       {
+        "opponent": "李芷颐",
+        "total_win": "1",
+        "total_lose": "1",
+        "total_game": 2
+      },
+      {
+        "opponent": "张甘泉",
+        "total_win": "1",
+        "total_lose": "0",
+        "total_game": 1
+      },
+      {
+        "opponent": "王淇乐",
+        "total_win": "1",
+        "total_lose": "0",
+        "total_game": 1
+      },
+      {
         "opponent": "李坤榕",
         "total_win": "1",
         "total_lose": "0",
@@ -20401,6 +20497,36 @@
         "total_game": 1
       },
       {
+        "opponent": "陈泓远",
+        "total_win": "0",
+        "total_lose": "1",
+        "total_game": 1
+      },
+      {
+        "opponent": "钟金宏",
+        "total_win": "0",
+        "total_lose": "1",
+        "total_game": 1
+      },
+      {
+        "opponent": "佘浩南",
+        "total_win": "0",
+        "total_lose": "1",
+        "total_game": 1
+      },
+      {
+        "opponent": "杨子言",
+        "total_win": "0",
+        "total_lose": "1",
+        "total_game": 1
+      },
+      {
+        "opponent": "漆小洛",
+        "total_win": "0",
+        "total_lose": "1",
+        "total_game": 1
+      },
+      {
         "opponent": "詹坤毅",
         "total_win": "0",
         "total_lose": "1",
@@ -20444,12 +20570,6 @@
       },
       {
         "opponent": "李昊苇",
-        "total_win": "0",
-        "total_lose": "1",
-        "total_game": 1
-      },
-      {
-        "opponent": "李芷颐",
         "total_win": "0",
         "total_lose": "1",
         "total_game": 1
@@ -28425,6 +28545,78 @@
         "result": "负",
         "competition": "羊城晚报预选赛",
         "edition": 39,
+        "round": 8
+      },
+      {
+        "date": "2026-11-27T16:00:00.000Z",
+        "name": "付涵一",
+        "opponent": "王天赐",
+        "result": "胜",
+        "competition": "羊城晚报预选赛",
+        "edition": 40,
+        "round": 1
+      },
+      {
+        "date": "2026-11-27T16:00:00.000Z",
+        "name": "付涵一",
+        "opponent": "陈俊宇",
+        "result": "负",
+        "competition": "羊城晚报预选赛",
+        "edition": 40,
+        "round": 2
+      },
+      {
+        "date": "2026-11-27T16:00:00.000Z",
+        "name": "付涵一",
+        "opponent": "张前昱",
+        "result": "胜",
+        "competition": "羊城晚报预选赛",
+        "edition": 40,
+        "round": 3
+      },
+      {
+        "date": "2026-11-27T16:00:00.000Z",
+        "name": "付涵一",
+        "opponent": "何全",
+        "result": "负",
+        "competition": "羊城晚报预选赛",
+        "edition": 40,
+        "round": 4
+      },
+      {
+        "date": "2026-11-28T16:00:00.000Z",
+        "name": "付涵一",
+        "opponent": "于鑫",
+        "result": "胜",
+        "competition": "羊城晚报预选赛",
+        "edition": 40,
+        "round": 5
+      },
+      {
+        "date": "2026-11-28T16:00:00.000Z",
+        "name": "付涵一",
+        "opponent": "范皓嘉",
+        "result": "负",
+        "competition": "羊城晚报预选赛",
+        "edition": 40,
+        "round": 6
+      },
+      {
+        "date": "2026-11-28T16:00:00.000Z",
+        "name": "付涵一",
+        "opponent": "陈烨铠",
+        "result": "负",
+        "competition": "羊城晚报预选赛",
+        "edition": 40,
+        "round": 7
+      },
+      {
+        "date": "2026-11-28T16:00:00.000Z",
+        "name": "付涵一",
+        "opponent": "李昊泽",
+        "result": "负",
+        "competition": "羊城晚报预选赛",
+        "edition": 40,
         "round": 8
       },
       {
@@ -48473,6 +48665,78 @@
         "round": 8
       },
       {
+        "date": "2026-11-27T16:00:00.000Z",
+        "name": "马睿雪",
+        "opponent": "黄浩航",
+        "result": "负",
+        "competition": "羊城晚报预选赛",
+        "edition": 40,
+        "round": 1
+      },
+      {
+        "date": "2026-11-27T16:00:00.000Z",
+        "name": "马睿雪",
+        "opponent": "崔定强",
+        "result": "胜",
+        "competition": "羊城晚报预选赛",
+        "edition": 40,
+        "round": 2
+      },
+      {
+        "date": "2026-11-27T16:00:00.000Z",
+        "name": "马睿雪",
+        "opponent": "姚新阳",
+        "result": "胜",
+        "competition": "羊城晚报预选赛",
+        "edition": 40,
+        "round": 3
+      },
+      {
+        "date": "2026-11-27T16:00:00.000Z",
+        "name": "马睿雪",
+        "opponent": "杨易臻",
+        "result": "胜",
+        "competition": "羊城晚报预选赛",
+        "edition": 40,
+        "round": 4
+      },
+      {
+        "date": "2026-11-28T16:00:00.000Z",
+        "name": "马睿雪",
+        "opponent": "罗宇涵",
+        "result": "胜",
+        "competition": "羊城晚报预选赛",
+        "edition": 40,
+        "round": 5
+      },
+      {
+        "date": "2026-11-28T16:00:00.000Z",
+        "name": "马睿雪",
+        "opponent": "周上琛",
+        "result": "负",
+        "competition": "羊城晚报预选赛",
+        "edition": 40,
+        "round": 6
+      },
+      {
+        "date": "2026-11-28T16:00:00.000Z",
+        "name": "马睿雪",
+        "opponent": "陈思隽",
+        "result": "负",
+        "competition": "羊城晚报预选赛",
+        "edition": 40,
+        "round": 7
+      },
+      {
+        "date": "2026-11-28T16:00:00.000Z",
+        "name": "马睿雪",
+        "opponent": "陈肯",
+        "result": "胜",
+        "competition": "羊城晚报预选赛",
+        "edition": 40,
+        "round": 8
+      },
+      {
         "date": "2025-09-30T16:00:00.000Z",
         "name": "马睿雪",
         "opponent": "罗宏捷",
@@ -52047,6 +52311,78 @@
         "competition": "深圳菁英赛",
         "edition": 1,
         "round": 7
+      },
+      {
+        "date": "2026-11-27T16:00:00.000Z",
+        "name": "罗钰林",
+        "opponent": "张甘泉",
+        "result": "胜",
+        "competition": "羊城晚报预选赛",
+        "edition": 40,
+        "round": 1
+      },
+      {
+        "date": "2026-11-27T16:00:00.000Z",
+        "name": "罗钰林",
+        "opponent": "陈泓远",
+        "result": "负",
+        "competition": "羊城晚报预选赛",
+        "edition": 40,
+        "round": 2
+      },
+      {
+        "date": "2026-11-27T16:00:00.000Z",
+        "name": "罗钰林",
+        "opponent": "李芷颐",
+        "result": "胜",
+        "competition": "羊城晚报预选赛",
+        "edition": 40,
+        "round": 3
+      },
+      {
+        "date": "2026-11-27T16:00:00.000Z",
+        "name": "罗钰林",
+        "opponent": "钟金宏",
+        "result": "负",
+        "competition": "羊城晚报预选赛",
+        "edition": 40,
+        "round": 4
+      },
+      {
+        "date": "2026-11-28T16:00:00.000Z",
+        "name": "罗钰林",
+        "opponent": "王淇乐",
+        "result": "胜",
+        "competition": "羊城晚报预选赛",
+        "edition": 40,
+        "round": 5
+      },
+      {
+        "date": "2026-11-28T16:00:00.000Z",
+        "name": "罗钰林",
+        "opponent": "佘浩南",
+        "result": "负",
+        "competition": "羊城晚报预选赛",
+        "edition": 40,
+        "round": 6
+      },
+      {
+        "date": "2026-11-28T16:00:00.000Z",
+        "name": "罗钰林",
+        "opponent": "杨子言",
+        "result": "负",
+        "competition": "羊城晚报预选赛",
+        "edition": 40,
+        "round": 7
+      },
+      {
+        "date": "2026-11-28T16:00:00.000Z",
+        "name": "罗钰林",
+        "opponent": "漆小洛",
+        "result": "负",
+        "competition": "羊城晚报预选赛",
+        "edition": 40,
+        "round": 8
       },
       {
         "date": "2026-09-11T16:00:00.000Z",
