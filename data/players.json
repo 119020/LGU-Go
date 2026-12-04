@@ -29,6 +29,13 @@
       "amateur_dan": 5
     },
     {
+      "id": 53,
+      "name": "丁泽洋",
+      "enroll_year": 2027,
+      "college": "",
+      "amateur_dan": 6
+    },
+    {
       "id": 55,
       "name": "薛溪瑨",
       "enroll_year": 2025,
@@ -356,13 +363,6 @@
       "enroll_year": 2026,
       "college": "永平",
       "amateur_dan": 5
-    },
-    {
-      "id": 53,
-      "name": "丁泽洋",
-      "enroll_year": "√",
-      "college": "⚪",
-      "amateur_dan": 6
     },
     {
       "id": 4,
